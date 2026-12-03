@@ -1,6 +1,14 @@
 # NoteHarbor
 
-NoteHarbor (formerly NoteSpace) is a note-taking application that can be deployed locally using Docker. This guide covers setup, daily usage, application updates, and persistent data storage on Windows.
+NoteHarbor (formerly NoteSpace) is a note-taking application available as a public web deployment on Render and for local deployment using Docker. This guide covers setup, daily usage, application updates, and persistent data storage on Windows.
+
+## Live application
+
+**Public demo:** [https://noteharbor.onrender.com/](https://noteharbor.onrender.com/)
+
+**Local Docker deployment:** [http://localhost:3000](http://localhost:3000) (requires a running local container).
+
+The public deployment and local Docker installation are separate environments. Do not assume their notes or databases are synchronized. Use non-sensitive sample notes in the public demo unless authentication and access controls have been verified.
 
 ## 1. Prerequisites
 
